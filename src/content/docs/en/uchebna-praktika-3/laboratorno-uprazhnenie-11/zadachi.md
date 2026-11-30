@@ -6,174 +6,236 @@ sidebar:
   order: 100
 ---
 
-### Business Case – Complaint Management System
 
-Develop a web application for managing complaints regarding purchased products.
+### Business Case – Extending the Service Request Management System
 
-The system contains information about completed purchases and the products included in them. A customer can submit a complaint about a product from an existing purchase by specifying a reason and a description of the identified problem.
+The existing service request management system is to be extended with functionality for submitting and processing complaints regarding completed services.
 
-A complaint can be submitted only within a specified period after the purchase date. A newly submitted complaint initially has status SUBMITTED.
+A customer can submit a complaint regarding a completed service by specifying the reason for the complaint and providing a description of the identified problem.
 
-After review, the complaint can be:
+A complaint can only be submitted if the following conditions are met:
 
-•	approved – APPROVED; 
+- the service request has the `COMPLETED` status;
+  
+- the type of service performed allows complaints to be submitted;
+  
+- the specified time limit for submitting a complaint after service completion has not expired.
 
-•	rejected – REJECTED. 
+Complaint eligibility and the submission time limit may depend on the type of service performed. The specific rules are to be defined and justified during the analysis of the business case and the existing application.
 
-When a complaint is approved, a method of resolving the complaint must be specified – replacement of the product or refund of the amount paid.
+A newly submitted complaint initially has the `SUBMITTED` status.
 
-For the same purchase and product, a new complaint must not be allowed if an active complaint already exists for it.
-A completed complaint cannot be modified.
+After being reviewed, the complaint may be:
 
-The system must allow viewing completed purchases and submitted complaints.
+- approved – `APPROVED`;
+  
+- rejected – `REJECTED`.
+
+When a complaint is approved, a resolution method must be specified:
+
+- performing the service again at no additional cost;
+  
+- reducing the price of the completed service.
+
+The system records the decision, but implementation of the process for carrying out the resolution is not required.
+
+A complaint remains active while its status is `SUBMITTED`. The expiration of the complaint submission period does not change the status of an already submitted complaint.
+
+A new complaint must not be submitted for the same service request if an active complaint already exists for that request.
+
+Once approved or rejected, a complaint is considered closed and cannot be modified. A new complaint may be submitted for the same service request if the complaint submission conditions are met.
+
+The system must allow submitted complaints and information about their associated service requests to be viewed.
+
+The addition of the new functionality must not disrupt existing business rules and business processes that are unaffected by the new requirements.
 
 ### Analysis and Design
 
-Before starting the implementation, analyze the given business case and define a strategy for working with the AI assistant.
+Before implementation begins, the current state of the application, the specified business case, and the relationship between the new functionality and the existing domain model and business processes must be analyzed.
 
-Independently determine:
+It must be determined whether the existing model and application structure support the addition of the new functionality and what preliminary changes are necessary.
 
-•	how the task will be divided into separate stages; 
+Based on the analysis, a strategy for extending the application and working with the AI assistant must be defined.
 
-•	the required project context for the individual tasks; 
+The following aspects must be determined independently:
 
-•	the scope of individual changes and the affected components; 
+- decomposition of the task into separate stages;
+  
+- the project context required for individual tasks;
+  
+- the scope of individual changes and the affected components;
+  
+- the need to modify the existing code before adding the new functionality;
+  
+- the approach to evaluating and validating AI-generated suggestions;
+  
+- the approach to independently verifying the implemented behavior.
 
-•	how the AI's proposals will be evaluated and verified; 
+During analysis and design, the required extensions to the domain model, business rules and validations, states and permitted state transitions, necessary REST operations, and responsibilities of the main components must be clarified.
 
-•	how the implemented behavior will be independently verified. 
+The impact of the planned changes on the existing functionality and automated tests must be analyzed.
 
-During the analysis and design process, clarify the domain model, business rules and validations, states and permitted transitions between them, the required REST operations, and the responsibilities of the main components.
+The order in which these tasks are addressed, the required context, and the approach to interacting with the AI assistant are not specified in advance.
 
-The sequence in which these tasks are addressed, the required context, and the approach to interacting with the AI are not predefined.
+The suggestions received must be evaluated against the specified business case and the existing application before being incorporated into the project. Functionality, roles, states, dependencies, or infrastructure that are not derived from the requirements must not be added automatically.
 
-Evaluate the resulting proposals against the given business case before including them in the project. Do not automatically add functionality, roles, states, dependencies, or infrastructure that do not follow from the requirements.
+When the available information is insufficient to determine an unambiguous solution, a distinction must be made between information that follows directly from the requirements, missing information, and assumptions made.
 
-When the provided information is insufficient for an unambiguous decision, distinguish between information that actually follows from the requirements, missing information, and assumptions that have been made.
+If an unsuitable or incomplete result is obtained, the strategy for working with the AI assistant may be adjusted according to the identified cause and the current state of the project.
 
-If a result is inappropriate or incomplete, the strategy for working with the AI may be changed according to the identified cause and the current state of the project.
+### Documentation of the Engineering Process
 
-### Documenting the Engineering Process
+An `AI_WORKLOG.md` file must be created in the root directory of the project.
 
-Create the following file in the root directory of the project: AI_WORKLOG.md
+The file is maintained throughout the development process and contains brief documentation of key interactions with the AI assistant and the engineering decisions made.
 
-The file should be updated during development and should contain brief documentation of key interactions with the AI assistant and the engineering decisions made.
+Not every interaction with the AI assistant needs to be documented, and a complete transcript of the conversations is not required. Only cases that are significant to the development of the project should be documented, such as:
 
-It is not necessary to describe every interaction with the AI, and a complete transcript of the conversations is not required. Document only cases that are significant to the development of the project, for example:
+- an important decision or change regarding the context used;
+  
+- an identified problem or limitation in the existing implementation;
+  
+- a decision to modify the existing model, structure, or business logic;
+  
+- an AI-generated suggestion that was accepted, corrected, or rejected;
+  
+- an identified assumption or missing information;
+  
+- an unsuitable or incorrect suggestion;
+  
+- a problem that led to a change in the initial approach;
+  
+- a choice between alternative solutions;
+  
+- significant verification of a generated solution.
 
-•	an important choice or change in the context used; 
-
-•	an AI proposal that was accepted, corrected, or rejected; 
-
-•	an identified assumption or missing information; 
-
-•	an inappropriate or incorrect proposal; 
-
-•	a problem that led to a change in the initial approach; 
-
-•	a choice between possible solutions; 
-
-•	a significant verification of a generated solution. 
-
-At the beginning of the file, briefly describe the initially selected strategy:
+The initially selected strategy must be briefly described at the beginning of the file:
 
 ```text
 # AI Worklog
 
 ## Initial Strategy
-Brief description of:
-- how the task is divided into separate parts;
-- how the necessary context is selected;
-- how AI proposals are evaluated;
-- how the implemented behavior is verified.
-For selected key interactions, the following structure can be used:
 
-## [Short Task Name]
+A brief description of:
+- the current state of the application and the identified
+  changes required;
+- the way the task has been decomposed into separate parts;
+- the approach to selecting the necessary context;
+- the approach to evaluating AI-generated suggestions;
+- the approach to verifying the implemented behavior.
+```
+
+The following structure may be used for selected key interactions:
+
+```text
+## [Short Task Title]
 
 ### Objective
 What problem needed to be solved?
 
 ### Provided Context
-What information or which files were used and why?
+What information or files were used and why?
 
 ### Main Prompt
-The main prompt or its significant part.
+The main prompt or its essential part.
 
 ### Result and Decision
-What did the AI propose?
-What was accepted, corrected, or rejected, and why?
+What did the AI suggest?
+What was accepted, corrected, or rejected and why?
 
 ### Verification
 How was the accepted solution verified?
-When a problem has led to a significant change in strategy, add the following section to the corresponding entry:
-
-### Problem and Change in Approach
-What problem was identified?
-How was the cause determined?
-What was changed in the way of working?
-What was the result after the change?
-This section should be used only when a significant change in the approach has actually occurred.
 ```
 
-**AI_WORKLOG.md is not evaluated according to the number of recorded interactions or prompts used**. Its purpose is to show the key engineering decisions and the evolution of the strategy for working with AI.
+When an encountered problem has led to a significant change in strategy, the following section should be added to the corresponding entry:
+
+```text
+### Problem and Change in Approach
+
+What problem was identified?
+How was its cause determined?
+What was changed in the approach?
+What was the result after the change?
+```
+
+This section is used only when a significant change in the approach has actually occurred.
+
+*AI_WORKLOG.md is not assessed based on the number of documented interactions or prompts used.* Its purpose is to demonstrate key engineering decisions and the evolution of the strategy for working with the AI assistant.
 
 ### Implementation
 
-Based on the completed analysis and design, develop a Spring Boot application implementing the main business process.
-During development, independently determine which tasks should use the AI assistant, what project context is required, and how the resulting proposals and generated solutions should be verified.
+Based on the analysis and design, the existing Spring Boot application is to be extended with functionality for managing complaints regarding completed services.
 
-The implemented behavior must be verified independently of the evaluation or explanation provided by the AI. When necessary, the working strategy should be changed according to the obtained results, and significant changes and their reasons should be recorded in AI_WORKLOG.md.
+The necessary changes to the existing application identified during analysis and design must be implemented.
 
-The application must implement at least:
+Throughout the development process, it must be independently determined which tasks require the use of the AI assistant, what project context is necessary, and how the suggestions and generated solutions are to be verified.
 
-•	a data model and persistence layer; 
+The implemented behavior must be verified independently of the assessment or explanation provided by the AI assistant. If necessary, the strategy must be adjusted according to the results obtained, and significant changes and their reasons must be documented in `AI_WORKLOG.md`.
 
-•	creation and viewing of purchase information; 
+The extended application must implement at least the following:
 
-•	submission and viewing of complaints for purchased products; 
+- the necessary extensions to the domain model and persistence layer;
+  
+- submission and viewing of complaints regarding completed services;
+  
+- validation of the service request status when submitting a complaint;
+  
+- validation of complaint eligibility based on the type of service performed;
+  
+- validation of the complaint submission time limit;
+  
+- prevention of multiple active complaints for the same service request;
+  
+- approval and rejection of complaints;
+  
+- specification of the resolution method for an approved complaint;
+  
+- control of permitted complaint state transitions;
+  
+- input data validation;
+  
+- appropriate handling of invalid business operations;
+  
+- a REST API for the new functionality.
 
-•	verification of the complaint submission deadline; 
+Existing components may be restructured where necessary, provided that previously implemented business behavior unaffected by the new requirements is preserved.
 
-•	prevention of more than one active complaint for the same purchased product; 
+H2 may continue to be used during Lab Exercise 11.
 
-•	approval and rejection of a complaint; 
-
-•	specification of the resolution method for an approved complaint; 
-
-•	control of permitted complaint state transitions; 
-
-•	input data validation; 
-
-•	appropriate handling of invalid business operations; 
-
-•	a REST API for the implemented functionality. 
-
-H2 may be used for this part of the task.
-
-A user interface is not required as part of Laboratory Exercise 11.
+Extending the existing user interface with the new functionality is not required during Lab Exercise 11.
 
 ### Verification of the Developed Solution
 
-During development and after implementing the main business process, independently determine appropriate methods for verifying the developed solution.
+During development and after implementing the new functionality, appropriate methods for verifying the developed solution must be determined independently.
 
-The verification should make it possible to determine whether the implemented behavior corresponds to the given business case, including whether:
+The verification process must establish whether the implemented behavior complies with the specified business case, including whether:
 
-•	a complaint can be created only for a product from an existing purchase; 
+- a complaint can only be created for an existing service request with the `COMPLETED` status;
+  
+- complaint submission restrictions based on the service type are applied correctly;
+  
+- the complaint submission time limit is applied correctly;
+  
+- expiration of the complaint submission period does not change the status of an already submitted complaint;
+  
+- no more than one active complaint can exist for the same service request;
+  
+- a new complaint can be submitted after a previous complaint has been closed only if the necessary conditions are met;
+  
+- permitted complaint state transitions are properly controlled;
+  
+- a resolution method is specified when a complaint is approved;
+  
+- a closed complaint cannot be modified;
+  
+- invalid input data and prohibited business operations are handled appropriately;
+  
+- the REST API is consistent with the implemented model and business process.
 
-•	the complaint submission deadline is applied correctly; 
+The impact of the implemented changes on the existing automated tests must be analyzed. The need to adapt and extend these tests must be determined independently.
 
-•	no more than one active complaint can exist for the same purchased product; 
+Both the correctness of the new functionality and the preservation of existing business behavior unaffected by the new requirements must be verified.
 
-•	permitted state transitions are controlled; 
+The verification approach is not specified in advance. The selection of appropriate verification methods is part of the independent development strategy.
 
-•	a resolution method is specified when a complaint is approved; 
-
-•	a completed complaint cannot be modified; 
-
-•	invalid input data and invalid business operations are handled appropriately; 
-
-•	the REST API corresponds to the implemented model and business process. 
-
-The method used to perform the verification is not predefined. Selecting appropriate verification methods is part of the independent development strategy.
-
-Significant verifications and results that have influenced an engineering decision or the strategy for working with AI should be recorded in AI_WORKLOG.md.
+Significant verification activities and results that have influenced an engineering decision or the strategy for working with the AI assistant must be documented in `AI_WORKLOG.md`.
