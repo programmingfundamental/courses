@@ -14,7 +14,7 @@ The tasks require you to design class hierarchies independently. Choose access m
 
 ## Topics
 
-1. [Independent Study Exercises](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/obobshtavashti-zadachi/)
+1. [Independent Study Exercises](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-13/obobshtavashti-zadachi/)
 
 ## Independent Study Exercises
 

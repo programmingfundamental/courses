@@ -14,7 +14,7 @@ taskPage: true
 
 ## Теми
 
-1. [Упражнения за извънаудиторна заетост](/courses/bg/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/obobshtavashti-zadachi/)
+1. [Упражнения за извънаудиторна заетост](/courses/bg/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-13/obobshtavashti-zadachi/)
 
 ## Упражнения за извънаудиторна заетост
 

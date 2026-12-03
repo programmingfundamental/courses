@@ -1,24 +1,11 @@
 ---
-title: "Laboratory Exercise 11"
+title: Lab 11 — Methods for working with collections
 sidebar:
   order: 12
+  label: Lab 11
 ---
 
-# Laboratory Exercise 11
+You will search by value and index, use binary search on sorted lists, and process collections with library algorithms and lambda expressions. You will compare object equality, changes through sublist views, and independent copies.
 
-## Sections
-
-- [Input and Output in Java](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-11/vhodno-izhodni-operacii-v-java/)
-  - [Using import with I/O operations](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-11/vhodno-izhodni-operacii-v-java/#using-import-with-io-operations)
-  - [Byte streams: ByteStream classes](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-11/vhodno-izhodni-operacii-v-java/#byte-streams-bytestream-classes)
-  - [Character streams: CharacterStream classes](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-11/vhodno-izhodni-operacii-v-java/#character-streams-characterstream-classes)
-  - [Standard streams](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-11/vhodno-izhodni-operacii-v-java/#standard-streams)
-  - [Structured data streams: DataInput and DataOutput](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-11/vhodno-izhodni-operacii-v-java/#structured-data-streams-datainput-and-dataoutput)
-  - [The Scanner class](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-11/vhodno-izhodni-operacii-v-java/#the-scanner-class)
+- [Theory and worked examples — Methods for working with collections](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-11/metodi-za-rabota-s-kolekcii/)
 - [Tasks](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-11/uprazhneniya-za-izvnauditorna-zaetost/)
-  - [Task](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-11/uprazhneniya-za-izvnauditorna-zaetost/#task)
-  - [Data model](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-11/uprazhneniya-za-izvnauditorna-zaetost/#data-model)
-  - [File input](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-11/uprazhneniya-za-izvnauditorna-zaetost/#file-input)
-  - [The BookStore class](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-11/uprazhneniya-za-izvnauditorna-zaetost/#the-bookstore-class)
-  - [File output](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-11/uprazhneniya-za-izvnauditorna-zaetost/#file-output)
-  - [Additional task — Scanner](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-11/uprazhneniya-za-izvnauditorna-zaetost/#additional-task--scanner)

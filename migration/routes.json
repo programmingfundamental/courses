@@ -3775,9 +3775,9 @@
   },
   {
     "source": "docs/BEO/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-11/README.md",
-    "target": "src/content/docs/bg/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-11/index.md",
+    "target": "src/content/docs/bg/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/index.md",
     "sourceSha256": "f8e074a1bc325c8b23995eb65a0cb5ee3b872441fe19a885d661565ed8d3358e",
-    "url": "/courses/bg/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-11/",
+    "url": "/courses/bg/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/",
     "oldUrls": [
       "/docs/BEO/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-11/README.html",
       "/docs/BEO/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-11/",
@@ -3786,36 +3786,36 @@
   },
   {
     "source": "docs/BEO/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-11/uprazhneniya-za-izvnauditorna-zaetost.md",
-    "target": "src/content/docs/bg/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-11/uprazhneniya-za-izvnauditorna-zaetost.md",
+    "target": "src/content/docs/bg/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/uprazhneniya-za-izvnauditorna-zaetost.md",
     "sourceSha256": "73d192f098411d1ec9be12ec6c6ac61c43f01aa8b744716682dc4e4b51929a3c",
-    "url": "/courses/bg/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-11/uprazhneniya-za-izvnauditorna-zaetost/",
+    "url": "/courses/bg/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/uprazhneniya-za-izvnauditorna-zaetost/",
     "oldUrls": [
       "/docs/BEO/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-11/uprazhneniya-za-izvnauditorna-zaetost.html"
     ]
   },
   {
     "source": "docs/BEO/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-11/vhodno-izhodni-operacii-v-java.md",
-    "target": "src/content/docs/bg/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-11/vhodno-izhodni-operacii-v-java.md",
+    "target": "src/content/docs/bg/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/vhodno-izhodni-operacii-v-java.md",
     "sourceSha256": "06ac6a5b661d140a711c6141f5b468b9415ad752585c89aa21a2859412dddfe2",
-    "url": "/courses/bg/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-11/vhodno-izhodni-operacii-v-java/",
+    "url": "/courses/bg/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/vhodno-izhodni-operacii-v-java/",
     "oldUrls": [
       "/docs/BEO/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-11/vhodno-izhodni-operacii-v-java.html"
     ]
   },
   {
     "source": "docs/BEO/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/obobshtavashti-zadachi.md",
-    "target": "src/content/docs/bg/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/obobshtavashti-zadachi.md",
+    "target": "src/content/docs/bg/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-13/obobshtavashti-zadachi.md",
     "sourceSha256": "a7783450d4a5ba3a90f9511fcb1a6a55f29269511536ec47b8fe1d4ac8fa73c0",
-    "url": "/courses/bg/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/obobshtavashti-zadachi/",
+    "url": "/courses/bg/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-13/obobshtavashti-zadachi/",
     "oldUrls": [
       "/docs/BEO/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/obobshtavashti-zadachi.html"
     ]
   },
   {
     "source": "docs/BEO/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/README.md",
-    "target": "src/content/docs/bg/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/index.md",
+    "target": "src/content/docs/bg/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-13/index.md",
     "sourceSha256": "1326af3b87a75027e8c0c8dd5c8f95531c7cc3bdbcffce9f0dbf2069b2deafa1",
-    "url": "/courses/bg/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/",
+    "url": "/courses/bg/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-13/",
     "oldUrls": [
       "/docs/BEO/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/README.html",
       "/docs/BEO/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/",
@@ -3824,9 +3824,9 @@
   },
   {
     "source": "docs/BEO/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/uprazhneniya-za-izvnauditorna-zaetost.md",
-    "target": "src/content/docs/bg/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/uprazhneniya-za-izvnauditorna-zaetost.md",
+    "target": "src/content/docs/bg/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-13/uprazhneniya-za-izvnauditorna-zaetost.md",
     "sourceSha256": "04e1b6b18a4f3de3db730a014b501b4281e0ae08b62f11c2761830fc1db88c0a",
-    "url": "/courses/bg/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/uprazhneniya-za-izvnauditorna-zaetost/",
+    "url": "/courses/bg/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-13/uprazhneniya-za-izvnauditorna-zaetost/",
     "oldUrls": [
       "/docs/BEO/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/uprazhneniya-za-izvnauditorna-zaetost.html"
     ]

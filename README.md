@@ -88,6 +88,14 @@ the other language's course overview when a lesson has no counterpart.
 
 ## Adding a lab
 
+OOP Part 1 lab 11 (collection methods) is authored in
+`course-materials/obektno-orientirano-programirane-1-chast/lab11/`.
+Run `npm run sync:oop-collections-lab` after editing its Bulgarian or English
+student pages or shared Java examples. The sync embeds the compilable examples
+and publishes only the six named student pages; `hint.md` remains unpublished.
+`npm run check` verifies synchronization. Other OOP labs retain their existing
+Markdown sources under `src/content/docs`.
+
 The Java networking master's course is authored in [`course-materials/network-programming-java/`](course-materials/network-programming-java/README.md).
 Run `npm run sync:network-labs` after editing its student `labXX.md` files to update the seven site pages.
 `npm run check` verifies that those pages match their sources. Instructor notes are kept outside the site content tree.

@@ -7,6 +7,12 @@ import { unified } from '@astrojs/markdown-remark';
 const routeMap = JSON.parse(readFileSync(new URL('./migration/routes.json', import.meta.url), 'utf8'));
 const redirects = Object.fromEntries(routeMap.flatMap(({ oldUrls, url }) => oldUrls.filter((old) => !old.endsWith('.html')).map((old) => [old, url])));
 redirects['/'] = '/courses/bg/';
+// Keep bookmarks to the named lessons after inserting OOP lab 11.
+for (const locale of ['bg', 'en']) {
+  const course = `/${locale}/obektno-orientirano-programirane-1-chast`;
+  redirects[`${course}/laboratorno-uprazhnenie-11/vhodno-izhodni-operacii-v-java/`] = `/courses${course}/laboratorno-uprazhnenie-12/vhodno-izhodni-operacii-v-java/`;
+  redirects[`${course}/laboratorno-uprazhnenie-12/obobshtavashti-zadachi/`] = `/courses${course}/laboratorno-uprazhnenie-13/obobshtavashti-zadachi/`;
+}
 
 export default defineConfig({
   site: 'https://programmingfundamental.github.io',
