@@ -1,20 +1,24 @@
 ---
-title: "Laboratory Exercise 12"
+title: "Lab 12"
 sidebar:
   order: 13
 ---
 
-# Laboratory Exercise 12
+# Lab 12
 
 ## Sections
 
-- [Tasks](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/obobshtavashti-zadachi/)
-  - [Topics](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/obobshtavashti-zadachi/#topics)
-- [Tasks](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/obobshtavashti-zadachi/)
-  - [Task 1](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/obobshtavashti-zadachi/#task-1)
-  - [Task 2](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/obobshtavashti-zadachi/#task-2)
-  - [Class Worker](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/obobshtavashti-zadachi/#class-worker)
-  - [Class Expert](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/obobshtavashti-zadachi/#class-expert)
-  - [Class Manager](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/obobshtavashti-zadachi/#class-manager)
-  - [Demonstration](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/obobshtavashti-zadachi/#demonstration)
-  - [Extension — Applying the topics covered](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/obobshtavashti-zadachi/#extension--applying-the-topics-covered)
+- [Input and Output in Java](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/vhodno-izhodni-operacii-v-java/)
+  - [Using import with I/O operations](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/vhodno-izhodni-operacii-v-java/#using-import-with-io-operations)
+  - [Byte streams: ByteStream classes](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/vhodno-izhodni-operacii-v-java/#byte-streams-bytestream-classes)
+  - [Character streams: CharacterStream classes](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/vhodno-izhodni-operacii-v-java/#character-streams-characterstream-classes)
+  - [Standard streams](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/vhodno-izhodni-operacii-v-java/#standard-streams)
+  - [Structured data streams: DataInput and DataOutput](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/vhodno-izhodni-operacii-v-java/#structured-data-streams-datainput-and-dataoutput)
+  - [The Scanner class](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/vhodno-izhodni-operacii-v-java/#the-scanner-class)
+- [Tasks](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/uprazhneniya-za-izvnauditorna-zaetost/)
+  - [Task](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/uprazhneniya-za-izvnauditorna-zaetost/#task)
+  - [Data model](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/uprazhneniya-za-izvnauditorna-zaetost/#data-model)
+  - [File input](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/uprazhneniya-za-izvnauditorna-zaetost/#file-input)
+  - [The BookStore class](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/uprazhneniya-za-izvnauditorna-zaetost/#the-bookstore-class)
+  - [File output](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/uprazhneniya-za-izvnauditorna-zaetost/#file-output)
+  - [Additional task — Scanner](/courses/en/obektno-orientirano-programirane-1-chast/laboratorno-uprazhnenie-12/uprazhneniya-za-izvnauditorna-zaetost/#additional-task--scanner)

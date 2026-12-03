@@ -1,0 +1,15 @@
+<!doctype html><html lang="bg" xmlns:th="http://www.thymeleaf.org"><head th:fragment="head(title)">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title th:text="${title} + ' · БанкЛаб'">БанкЛаб</title><link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script>
+</head><body>
+<header th:fragment="header" class="topbar"><a class="brand" href="/profile"><span class="brand-mark">Б</span><span>БанкЛаб<small>УЧЕБНО БАНКИРАНЕ</small></span></a><span class="exam-badge">Контролно 2</span><div class="user-menu" th:if="${examSession != null}"><span>user <small th:text="${examSession.faculty}"></small></span><form action="/logout" method="post"><input type="hidden" name="csrf" th:value="${csrf}"><button class="quiet compact" type="submit">Изход</button></form></div></header>
+<aside th:fragment="sidebar" class="sidebar"><p class="nav-caption">РАБОТНО ПРОСТРАНСТВО</p><nav aria-label="Работни страници">
+<a href="/profile" th:classappend="${active == '/profile' or active == '/'} ? 'active'">Моят профил</a>
+<a href="/accounts" th:classappend="${active == '/accounts'} ? 'active'">Търсене на сметки</a>
+<a href="/requests/new" th:classappend="${active == '/requests/new'} ? 'active'">Нова заявка</a>
+<a href="/requests" th:classappend="${active == '/requests'} ? 'active'">Моите заявки</a>
+<a href="/decrypt" th:classappend="${active == '/decrypt'} ? 'active'">Декриптиране</a>
+</nav><div class="sidebar-bottom"><a class="report-link" href="/report" th:classappend="${active == '/report'} ? 'active'">Задание и протокол</a><p>Локална учебна среда.<br>Всички банкови данни са фиктивни.</p></div></aside>
+<footer th:fragment="footer">Технически университет – Варна <span>Приложна уеб сигурност · Контролно 2</span></footer>
+<section th:fragment="accountTable(rows)" class="card table-card"><div class="table-scroll"><table class="account-table"><thead><tr><th>Сметка / собственик</th><th>Титуляр и учебно ЕГН</th><th>Наличност</th><th>Защитен IBAN</th></tr></thead><tbody><tr th:each="a:${rows}"><td><strong th:text="${a.account_type}"></strong><small><span th:text="${a.id}"></span> · <span th:text="${a.owner_login}"></span></small></td><td><span th:text="${a.holder}"></span><code class="egn" th:text="${a.egn}"></code></td><td class="money"><strong th:text="${#numbers.formatDecimal(a.balance,1,2)}"></strong><small th:text="${a.currency}"></small></td><td class="cipher-cell"><code class="cipher" th:text="${a.encrypted_iban}"></code><button type="button" class="copy quiet compact" th:attr="data-copy=${a.encrypted_iban}">Копирай IBAN</button></td></tr><tr th:if="${#lists.isEmpty(rows)}"><td colspan="4" class="empty">Няма сметки по зададените условия.</td></tr></tbody></table></div></section>
+</body></html>
