@@ -13,6 +13,8 @@
     <nav aria-label="Основна навигация">
       <a th:href="@{/accounts}">Изведи сметките ми</a>
       <a th:href="@{/accounts/new}">Откриване на сметка</a>
+      <a th:if="${role == 'ADMIN'}" th:href="@{/admin}">Администрация</a>
+      <span class="badge" th:text="${role}">USER</span>
       <form method="post" th:action="@{/logout}"><button class="link">Изход</button></form>
     </nav>
   </div>

@@ -1,6 +1,7 @@
 CREATE TABLE bank_users (
   login VARCHAR(30) PRIMARY KEY,
-  password_hash VARCHAR(80) NOT NULL
+  password_hash VARCHAR(80) NOT NULL,
+  role VARCHAR(10) NOT NULL CHECK (role IN ('USER', 'ADMIN'))
 );
 CREATE SEQUENCE iban_number START WITH 1;
 CREATE TABLE accounts (

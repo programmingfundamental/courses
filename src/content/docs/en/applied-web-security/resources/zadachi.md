@@ -65,8 +65,16 @@ Replace ROT5 with authenticated encryption using a separate random nonce for eve
 
 ### Task 6 — Regression checks and submission
 
-In the protected copy, adapt tests that previously confirmed vulnerable behavior. Cover successful/failed login, ownership and filters, attempted SQL injection, unique generated IBANs, ownership derived from the session, literal rendering of stored XSS, and encryption/decryption with tamper rejection. Verify script execution in a browser as well: text appearing in an HTTP response alone does not prove whether JavaScript executes.
+In the protected copy, adapt tests that previously confirmed vulnerable behavior. Cover successful/failed login, ownership and filters, attempted SQL injection, unique generated IBANs, ownership derived from the authenticated context, literal rendering of stored XSS, rejection of an edited JWT, and encryption/decryption with tamper rejection. Verify script execution in a browser as well: text appearing in an HTTP response alone does not prove whether JavaScript executes.
 
 **Expected:** the protected build and checks pass while login, filtering, and account creation continue to work.
 
 **Submit one ZIP:** protected source code and tests, a README with startup/configuration commands, a short report for tasks 1–6, and screenshots. Exclude real personal data, keys, local databases, `target/`, and downloaded dependencies. State your environment and the exact test command.
+
+### Task 7 — Change a role in an unsigned JWT
+
+Sign in as `user` / `123456` and open `/admin`. Inspect the `BANKLAB_TOKEN` cookie in DevTools and identify its header, payload, and signature segment. Change only the `role` claim from `USER` to `ADMIN`, leave the signature segment empty, and save the token back as the cookie. Open `/admin` again.
+
+**Expected:** `/admin` denies access before the edit and displays all six fictional bank accounts afterward. A fresh login issues the `USER` role again.
+
+**Submit:** a screenshot or protocol showing the initial role, the response before and after the edit, and the visible permissions. Explain why Base64URL is not a signature, what HMAC/RSA signing changes, and why the server must get roles from a trusted source. Use this exercise only with the local lab project.

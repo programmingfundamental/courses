@@ -16,8 +16,8 @@ public class BankApplication {
     @Bean
     ApplicationRunner seed(JdbcTemplate db, PasswordEncoder encoder, Accounts accounts) {
         return args -> {
-            db.update("insert into bank_users(login,password_hash) values (?,?)", "user", encoder.encode("123456"));
-            db.update("insert into bank_users(login,password_hash) values (?,?)", "admin", encoder.encode("admin"));
+            db.update("insert into bank_users(login,password_hash,role) values (?,?,?)", "user", encoder.encode("123456"), "USER");
+            db.update("insert into bank_users(login,password_hash,role) values (?,?,?)", "admin", encoder.encode("admin"), "ADMIN");
             for (SampleAccount sample : SampleAccount.EXAMPLES) {
                 accounts.add(sample.owner(), sample.firstName(), sample.middleName(), sample.lastName(),
                     sample.type(), sample.openedOn(), sample.egn(), sample.reason());
