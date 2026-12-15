@@ -43,3 +43,8 @@ java -jar target/bank-security-assessment2.jar
 ```
 
 В Linux/macOS заменете Maven командата с `sh mvnw verify`. Първото изграждане може да изтегли Maven и зависимостите. За готовия студентски пакет използвайте start.cmd от неговата папка.
+
+## Учебна демонстрация: отгатване на парола
+
+Отделната програма `tools/PasswordGuessingDemo.java` прави до пет последователни опита единствено към фиксирания `127.0.0.1:9020`. Стартирайте я от папката на проекта с `java tools/PasswordGuessingDemo.java`, докато BankLab работи. Тя не приема адрес или външен списък с пароли; описание има в `tools/PasswordGuessingDemo.md`.
+

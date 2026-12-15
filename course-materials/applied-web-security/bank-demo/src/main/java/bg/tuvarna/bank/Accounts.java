@@ -48,6 +48,10 @@ public class Accounts {
         return db.query(sql, ROW, owner);
     }
 
+    public List<Account> all() {
+        return db.query(SELECT + "order by id", ROW);
+    }
+
     public Optional<Account> one(long id, String owner) {
         return db.query(SELECT + "where id = ? and owner_login = ?", ROW, id, owner).stream().findFirst();
     }
